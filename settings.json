@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "solocloud.host",
-    "port": 25565,
+    "ip": "Apex_legend0.aternos.me",
+    "port": 35829,
     "version": "1.20.1",
     "try-creative": false
   },
